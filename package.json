@@ -1,0 +1,10 @@
+{
+  "name": "ai_wms",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["services/*", "web", "mobile"],
+  "scripts": {
+    "bootstrap": "npm ci",
+    "start:dev": "echo \"Run individual service dev scripts from package.json\""
+  }
+}

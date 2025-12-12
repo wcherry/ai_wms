@@ -1,0 +1,9 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"Run your frontend dev server (e.g., Vite)\"",
+    "build": "echo \"Build step placeholder\""
+  }
+}
